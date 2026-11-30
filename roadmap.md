@@ -87,7 +87,6 @@ Not completed yet.
 ### Code Reuse Decision
 To be determined after exploring Radiant's code
 and attempting to run the application.
-
 ---
 
 ## Sprint 1 Goal
@@ -98,3 +97,73 @@ understanding of how we can develop Glow Guide.
 We want to use what we learn from Radiant to help
 us decide which features and programming techniques
 would work best for our own skincare website.
+
+---
+
+# 🌸 Glow Guide — Sprint 2 Roadmap 💗
+
+## Sprint 2: Website Development
+
+### Nefertari — Website Design & Skincare Routines
+
+**Responsibilities:**
+Create the main Glow Guide website, design the
+pink theme, and build the morning and nighttime
+skincare routine pages.
+
+### Nefertari's Task Checklist
+
+- [ ] **Task 1: Create the Flask Application**
+  - Create the app.py file.
+  - Set up Flask and the website routes.
+  - Commit: "Created Flask app with homepage and skincare routes"
+
+- [ ] **Task 2: Build the Homepage**
+  - Create index.html.
+  - Add a welcome message and skincare routine cards.
+  - Commit: "Built homepage with morning and nighttime routine cards"
+
+- [ ] **Task 3: Design the Website**
+  - Create style.css.
+  - Add pink colors, buttons, and page styling.
+  - Commit: "Added pink styling and responsive website layout"
+
+- [ ] **Task 4: Create Website Navigation**
+  - Create base.html.
+  - Add links to the homepage and skincare routine pages.
+  - Commit: "Created shared navigation for skincare pages"
+
+- [ ] **Task 5: Build Morning Routine Page**
+  - Create morning.html.
+  - Add a morning skincare checklist.
+  - Commit: "Built morning skincare page with routine checklist"
+
+- [ ] **Task 6: Build Nighttime Routine Page**
+  - Create nighttime.html.
+  - Add a nighttime skincare checklist.
+  - Commit: "Built nighttime skincare page with routine checklist"
+
+---
+
+## Nefertari's Progress
+
+**Total Planned Tasks:** 6
+
+**Completed Tasks:** 0
+
+**Remaining Tasks:** 6
+
+## Sprint 2 Goal
+My goal for Sprint 2 is to create the foundation
+of the Glow Guide website using Python, Flask,
+HTML, and CSS.
+
+I plan to build a homepage, create a pink
+website design, add navigation, and develop
+morning and nighttime skincare routine pages.
+
+Each completed coding task will be committed
+and pushed to our KSU-IS GitHub repository
+using GitHub Desktop.
+
+
