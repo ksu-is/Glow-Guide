@@ -37,7 +37,7 @@ to develop Glow Guide.
 
 
 ### ⏳ Incomplete Tasks
-- [] Enter tasks to you want to commit
+- [ ] Enter tasks to you want to commit
 ---
 
 ## Existing Python Project Research
