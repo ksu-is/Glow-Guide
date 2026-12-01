@@ -1,5 +1,5 @@
 from flask import Flask, render_template, request, redirect, url_for
-from storage import get_products, add_product, delete_product
+from storage import get_products, add_product, delete_product, add_journal_entry, get_journal_entries
 
 app = Flask(__name__)
 
@@ -12,7 +12,7 @@ def home():
         <meta charset="UTF-8">
         <title>Glow Guide 🌸</title>
 
-        <style>s
+        <style>
             body {
                 background-color: #FFF0F5;
                 font-family: Arial, sans-serif;
@@ -111,16 +111,24 @@ def products():
 
     return render_template("products.html", products=get_products())
 
-#add remove route
+# add remove route
 @app.route("/products/delete/<int:product_id>", methods=["POST"])
 def remove_product(product_id):
     delete_product(product_id)
     return redirect(url_for("products"))
 
-#create and open journal route
+# create and open journal route
 @app.route("/journal", methods=["GET", "POST"])
 def journal():
-    return render_template("journal.html", entries=[])
+    if request.method == "POST":
+        entry_date = request.form.get("entry_date", "").strip()
+        skin_concerns = request.form.get("skin_concerns", "").strip()
+        observations = request.form.get("observations", "").strip()
+        if entry_date and skin_concerns and observations:
+            add_journal_entry(entry_date, skin_concerns, observations)
+        return redirect(url_for("journal"))
+
+    return render_template("journal.html", entries=get_journal_entries())
 
 if __name__ == "__main__":
     app.run(debug=True)
