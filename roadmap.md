@@ -167,4 +167,67 @@ Each completed coding task will be committed
 and pushed to our KSU-IS GitHub repository
 using GitHub Desktop.
 
+### Joy — Product Tracking & Skincare Journal
+
+**Responsibilities:**
+Create the skincare product tracker, allow users
+to manage their products, and develop a skincare
+journal to record changes in their skin.
+
+
+### Joy's Task Checklist
+
+- [ ] **Task 1: Set Up Product Data Storage**
+  - Create a way to store skincare product information.
+  - Organize product names, brands, and expiration dates.
+  - Commit: "Created product data storage for skincare information"
+    
+- [ ] **Task 2: Build Product Tracker Page**
+  - Create products.html.
+  - Display a list of skincare products.
+  - Commit: "Built product tracker page to display skincare products"
+
+- [ ] **Task 3: Add Product Entry Form**
+  - Allow users to enter product names and brands.
+  - Add fields for product expiration dates.
+  - Commit: "Added product entry form for skincare tracking"
+
+- [ ] **Task 4: Add Product Management**
+  -  Allow users to save and remove skincare products.
+  - Update the product list when changes are made.
+  - Commit: "Added functionality to save and delete skincare products"
+
+- [ ] **Task 5: Create Skincare Journal**
+  - Create journal.html.
+  - Add a form for recording skin concerns and observations.
+  - Commit: "Created skincare journal with daily entry form"
+    
+- [ ] **Task 6: Display Saved Journal Entries**
+  - Save journal entries.
+  - Display previous entries for users to review.
+  - Commit: "Added journal history to track skincare progress"
+---
+
+## Joy's Progress
+
+**Total Planned Tasks:** 6
+
+**Completed Tasks:** 0
+
+**Remaining Tasks:** 6
+
+## Sprint 2 Goal
+My goal for Sprint 2 is to develop the skincare
+product tracking and journal features for Glow Guide.
+
+I will create a product organizer where users
+can add, save, and remove skincare products.
+She will also build a skincare journal that
+allows users to record changes in their skin
+and review previous entries.
+
+Each completed coding task will be committed
+and pushed to our KSU-IS GitHub repository
+using GitHub Desktop.
+
 
