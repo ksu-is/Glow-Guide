@@ -11,6 +11,25 @@
     <h1>Skincare Product Tracker</h1>
     <p>View your tracked skincare products, brands, and expiration dates.</p>
 
+<form action="/products" method="POST" class="product-form">
+      <div class="form-field">
+        <label for="name">Product Name</label>
+        <input type="text" id="name" name="name" placeholder="e.g., Hydrating Cleanser" required>
+      </div>
+
+      <div class="form-field">
+        <label for="brand">Brand</label>
+        <input type="text" id="brand" name="brand" placeholder="e.g., CeraVe" required>
+      </div>
+
+      <div class="form-field">
+        <label for="expiration_date">Expiration Date</label>
+        <input type="date" id="expiration_date" name="expiration_date" required>
+      </div>
+
+      <button type="submit" class="submit-btn">Add Product</button>
+    </form>
+
     {% if products %}
       <ul class="product-list">
         {% for product in products %}

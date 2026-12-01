@@ -99,5 +99,17 @@ def home():
     </html>
     """
 
+@app.route("/products", methods=["GET", "POST"])
+def products():
+    if request.method == "POST":
+        name = request.form.get("name", "")
+        brand = request.form.get("brand", "")
+        expiration_date = request.form.get("expiration_date", "")
+        if name and brand and expiration_date:
+            add_product(name, brand, expiration_date)
+        return redirect(url_for("products"))
+
+    return render_template("products.html", products=get_products())
+
 if __name__ == "__main__":
     app.run(debug=True)
