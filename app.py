@@ -1,0 +1,103 @@
+
+from flask import Flask
+
+app = Flask(__name__)
+
+@app.route("/")
+def home():
+    return """
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Glow Guide 🌸</title>
+
+        <style>s
+            body {
+                background-color: #FFF0F5;
+                font-family: Arial, sans-serif;
+                text-align: center;
+                margin: 0;
+                color: #9B3D68;
+            }
+
+            header {
+                background-color: #F8BBD0;
+                padding: 45px;
+            }
+
+            h1 {
+                color: #C2185B;
+                font-size: 45px;
+            }
+
+            h2 {
+                color: #D94F91;
+            }
+
+            .container {
+                padding: 45px 20px;
+            }
+
+            .card {
+                background-color: white;
+                border-radius: 20px;
+                padding: 30px;
+                max-width: 450px;
+                margin: 25px auto;
+                box-shadow: 0 5px 15px #F5C6D8;
+            }
+
+            .button {
+                display: inline-block;
+                background-color: #E75480;
+                color: white;
+                padding: 15px 25px;
+                border-radius: 25px;
+                text-decoration: none;
+                margin-top: 15px;
+                font-weight: bold;
+            }
+
+            .button:hover {
+                background-color: #C2185B;
+            }
+        </style>
+    </head>
+
+    <body>
+        <header>
+            <h1>🌸 Glow Guide 💗</h1>
+            <p>Your Personalized Skincare Routine Tracker</p>
+        </header>
+
+        <div class="container">
+            <div class="card">
+                <h2>Welcome to Your Glow Journey! ✨</h2>
+                <p>
+                    Your skincare bestie is here to help
+                    you stay organized and consistent!
+                </p>
+                <p>
+                    Track your products, build routines,
+                    and keep your skin glowing.
+                </p>
+                <a class="button" href="#features">
+                    Let's Get Glowing!
+                </a>
+            </div>
+
+            <div class="card" id="features">
+                <h2>💕 Coming Soon!</h2>
+                <p>☀️ Morning Skincare Routines</p>
+                <p>🌙 Nighttime Skincare Routines</p>
+                <p>🧴 Skincare Product Tracker</p>
+                <p>✨ Skincare Progress Journal</p>
+            </div>
+        </div>
+    </body>
+    </html>
+    """
+
+if __name__ == "__main__":
+    app.run(debug=True)
