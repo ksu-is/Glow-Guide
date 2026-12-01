@@ -1,5 +1,5 @@
 from flask import Flask, render_template, request, redirect, url_for
-from storage import get_products, add_product
+from storage import get_products, add_product, delete_product
 
 app = Flask(__name__)
 
@@ -110,6 +110,12 @@ def products():
         return redirect(url_for("products"))
 
     return render_template("products.html", products=get_products())
+
+#add remove route
+@app.route("/products/delete/<int:product_id>", methods=["POST"])
+def remove_product(product_id):
+    delete_product(product_id)
+    return redirect(url_for("products"))
 
 if __name__ == "__main__":
     app.run(debug=True)
