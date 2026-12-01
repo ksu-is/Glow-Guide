@@ -1,5 +1,5 @@
-
-from flask import Flask
+from flask import Flask, render_template, request, redirect, url_for
+from storage import get_products, add_product
 
 app = Flask(__name__)
 
