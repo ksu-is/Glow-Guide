@@ -37,7 +37,7 @@ to develop Glow Guide.
 
 
 ### ⏳ Incomplete Tasks
-- [] Enter tasks to you want to commit
+- [ ] Enter tasks to you want to commit
 ---
 
 ## Existing Python Project Research
@@ -88,7 +88,6 @@ Not completed yet.
 ### Code Reuse Decision
 To be determined after exploring Radiant's code
 and attempting to run the application.
-
 ---
 
 ## Sprint 1 Goal
@@ -99,3 +98,136 @@ understanding of how we can develop Glow Guide.
 We want to use what we learn from Radiant to help
 us decide which features and programming techniques
 would work best for our own skincare website.
+
+---
+
+# 🌸 Glow Guide — Sprint 2 Roadmap 💗
+
+## Sprint 2: Website Development
+
+### Nefertari — Website Design & Skincare Routines
+
+**Responsibilities:**
+Create the main Glow Guide website, design the
+pink theme, and build the morning and nighttime
+skincare routine pages.
+
+### Nefertari's Task Checklist
+
+- [ ] **Task 1: Create the Flask Application**
+  - Create the app.py file.
+  - Set up Flask and the website routes.
+  - Commit: "Created Flask app with homepage and skincare routes"
+
+- [ ] **Task 2: Build the Homepage**
+  - Create index.html.
+  - Add a welcome message and skincare routine cards.
+  - Commit: "Built homepage with morning and nighttime routine cards"
+
+- [ ] **Task 3: Design the Website**
+  - Create style.css.
+  - Add pink colors, buttons, and page styling.
+  - Commit: "Added pink styling and responsive website layout"
+
+- [ ] **Task 4: Create Website Navigation**
+  - Create base.html.
+  - Add links to the homepage and skincare routine pages.
+  - Commit: "Created shared navigation for skincare pages"
+
+- [ ] **Task 5: Build Morning Routine Page**
+  - Create morning.html.
+  - Add a morning skincare checklist.
+  - Commit: "Built morning skincare page with routine checklist"
+
+- [ ] **Task 6: Build Nighttime Routine Page**
+  - Create nighttime.html.
+  - Add a nighttime skincare checklist.
+  - Commit: "Built nighttime skincare page with routine checklist"
+
+---
+
+## Nefertari's Progress
+
+**Total Planned Tasks:** 6
+
+**Completed Tasks:** 0
+
+**Remaining Tasks:** 6
+
+## Sprint 2 Goal
+My goal for Sprint 2 is to create the foundation
+of the Glow Guide website using Python, Flask,
+HTML, and CSS.
+
+I plan to build a homepage, create a pink
+website design, add navigation, and develop
+morning and nighttime skincare routine pages.
+
+Each completed coding task will be committed
+and pushed to our KSU-IS GitHub repository
+using GitHub Desktop.
+
+### Joy — Product Tracking & Skincare Journal
+
+**Responsibilities:**
+Create the skincare product tracker, allow users
+to manage their products, and develop a skincare
+journal to record changes in their skin.
+
+
+### Joy's Task Checklist
+
+- [ ] **Task 1: Set Up Product Data Storage**
+  - Create a way to store skincare product information.
+  - Organize product names, brands, and expiration dates.
+  - Commit: "Created product data storage for skincare information"
+    
+- [ ] **Task 2: Build Product Tracker Page**
+  - Create products.html.
+  - Display a list of skincare products.
+  - Commit: "Built product tracker page to display skincare products"
+
+- [ ] **Task 3: Add Product Entry Form**
+  - Allow users to enter product names and brands.
+  - Add fields for product expiration dates.
+  - Commit: "Added product entry form for skincare tracking"
+
+- [ ] **Task 4: Add Product Management**
+  -  Allow users to save and remove skincare products.
+  - Update the product list when changes are made.
+  - Commit: "Added functionality to save and delete skincare products"
+
+- [ ] **Task 5: Create Skincare Journal**
+  - Create journal.html.
+  - Add a form for recording skin concerns and observations.
+  - Commit: "Created skincare journal with daily entry form"
+    
+- [ ] **Task 6: Display Saved Journal Entries**
+  - Save journal entries.
+  - Display previous entries for users to review.
+  - Commit: "Added journal history to track skincare progress"
+---
+
+## Joy's Progress
+
+**Total Planned Tasks:** 6
+
+**Completed Tasks:** 0
+
+**Remaining Tasks:** 6
+
+## Sprint 2 Goal
+My goal for Sprint 2 is to develop the skincare
+product tracking and journal features for Glow Guide.
+
+I will create a product organizer where users
+can add, save, and remove skincare products.
+She will also build a skincare journal that
+allows users to record changes in their skin
+and review previous entries.
+
+Each completed coding task will be committed
+and pushed to our KSU-IS GitHub repository
+using GitHub Desktop.
+
+
