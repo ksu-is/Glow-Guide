@@ -114,17 +114,17 @@ skincare routine pages.
 
 ### Nefertari's Task Checklist
 
-- [ ] **Task 1: Create the Flask Application**
+- [x] **Task 1: Create the Flask Application**
   - Create the app.py file.
   - Set up Flask and the website routes.
   - Commit: "Created Flask app with homepage and skincare routes"
 
-- [ ] **Task 2: Build the Homepage**
+- [x] **Task 2: Build the Homepage**
   - Create index.html.
   - Add a welcome message and skincare routine cards.
   - Commit: "Built homepage with morning and nighttime routine cards"
 
-- [ ] **Task 3: Design the Website**
+- [x] **Task 3: Design the Website**
   - Create style.css.
   - Add pink colors, buttons, and page styling.
   - Commit: "Added pink styling and responsive website layout"
