@@ -28,15 +28,16 @@ to develop Glow Guide.
 - [x] Confirm repository ownership or maintainer access. **Joy**
 - [x] Verify README.md changes have been committed. **Joy**
 - [x] Explore Radiant's GitHub repository. **Nefertari**
+- [x] Read and examine Radiant's Python code.
+- [x] Attempt to run Radiant.
+- [x] Document our code review findings.
+- [x] Record the results of attempting to run Radiant.
+- [x] Decide which features or coding techniques we may use.
+- [x] Update and commit projectroadmap.md.
+
 
 ### ⏳ Incomplete Tasks
-- [ ] Read and examine Radiant's Python code.
-- [ ] Attempt to run Radiant.
-- [ ] Document our code review findings.
-- [ ] Record the results of attempting to run Radiant.
-- [ ] Decide which features or coding techniques we may use.
-- [ ] Update and commit projectroadmap.md.
-
+- [] Enter tasks to you want to commit
 ---
 
 ## Existing Python Project Research
