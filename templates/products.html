@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Tracker — Glow Guide</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="tracker-container">
+    <h1>Skincare Product Tracker</h1>
+    <p>View your tracked skincare products, brands, and expiration dates.</p>
+
+    {% if products %}
+      <ul class="product-list">
+        {% for product in products %}
+          <li class="product-card">
+            <h2>{{ product.name }}</h2>
+            <p><strong>Brand:</strong> {{ product.brand }}</p>
+            <p><strong>Expiration Date:</strong> {{ product.expiration_date }}</p>
+          </li>
+        {% endfor %}
+      </ul>
+    {% else %}
+      <p>No skincare products to display yet.</p>
+    {% endif %}
+  </main>
+</body>
+</html>
