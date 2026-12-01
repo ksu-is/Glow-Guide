@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skincare Journal — Glow Guide</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="journal-container">
+    <h1>Skincare Progress Journal</h1>
+    <p>Log daily skin concerns, observations, and how your skin is responding.</p>
+
+    <form action="/journal" method="POST" class="journal-form">
+      <div class="form-field">
+        <label for="entry_date">Date</label>
+        <input type="date" id="entry_date" name="entry_date" required>
+      </div>
+
+      <div class="form-field">
+        <label for="skin_concerns">Skin Concerns</label>
+        <input type="text" id="skin_concerns" name="skin_concerns" placeholder="e.g., Dryness around cheeks, minor breakout" required>
+      </div>
+
+      <div class="form-field">
+        <label for="observations">Observations / Notes</label>
+        <textarea id="observations" name="observations" rows="4" placeholder="e.g., Skin felt calmer after morning moisturizer" required></textarea>
+      </div>
+
+      <button type="submit" class="submit-btn">Save Entry</button>
+    </form>
+
+    <section class="journal-history">
+      <h2>Previous Entries</h2>
+      {% if entries %}
+        <ul class="entry-list">
+          {% for entry in entries %}
+            <li class="entry-card">
+              <p><strong>Date:</strong> {{ entry.entry_date }}</p>
+              <p><strong>Skin Concerns:</strong> {{ entry.skin_concerns }}</p>
+              <p><strong>Observations:</strong> {{ entry.observations }}</p>
+            </li>
+          {% endfor %}
+        </ul>
+      {% else %}
+        <p>No journal entries recorded yet.</p>
+      {% endif %}
+    </section>
+  </main>
+</body>
+</html>

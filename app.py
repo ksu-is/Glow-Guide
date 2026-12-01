@@ -117,5 +117,10 @@ def remove_product(product_id):
     delete_product(product_id)
     return redirect(url_for("products"))
 
+#create and open journal route
+@app.route("/journal", methods=["GET", "POST"])
+def journal():
+    return render_template("journal.html", entries=[])
+
 if __name__ == "__main__":
     app.run(debug=True)
